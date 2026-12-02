@@ -18,7 +18,7 @@ enter 9 to exit
             balance += deposit
             print("\nDeposited")
         case 2:
-            print("Enter withdawal amount: ",)
+            print("Enter withdawal amount: ")
             withdraw = int(input())
             if withdraw <= balance:
                 balance -= withdraw
