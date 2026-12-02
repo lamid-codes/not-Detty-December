@@ -13,16 +13,16 @@ enter 9 to exit
     menuOption = int(input())
     match menuOption:
         case 1:
-            print("\nEnter Deposit amount: ", end="")
+            print("\nEnter Deposit amount: ")
             deposit = int(input())
             balance += deposit
             print("\nDeposited")
         case 2:
-            print("Enter withdawal amount: ", end="")
+            print("Enter withdawal amount: ",)
             withdraw = int(input())
             if withdraw <= balance:
                 balance -= withdraw
-                print("\nWithdrawal Successful!!")
+                print("\nWithdrawal Successful")
             else:
                 print("\nInsufficient Balance")
         case 3:
